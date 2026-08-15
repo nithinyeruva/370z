@@ -1,0 +1,16 @@
+# Raw video is too large even for LFS on most plans - back up separately
+08-media/video/raw/
+# Generated artifacts
+09-data/processed/
+08-media/charts/*.png
+08-media/charts/*.svg
+10-portfolio/exports/
+# CAD scratch
+cad/sources/*.bak
+*.f3d.lock
+# OS
+.DS_Store
+Thumbs.db
+
+# Local-only: contains direct Notion workspace URLs
+00-project/notion-integration.md

@@ -1,0 +1,17 @@
+category,phase,planned_low,planned_high,actual,notes
+Vehicle purchase,1,18000,30000,,Target <=22k; Sport package coupe preferred
+Baseline & instrumentation,1,1500,3000,,Fluids; gauges; data logger; corner scales; first track day
+Suspension - dampers & springs,2,2500,3500,,Double-adjustable; rebuildable
+Wheels,2,1600,2600,,18in; two sets eventually
+Tires,2,1600,2400,,200TW; recurring
+Brakes - pads/lines/fluid/rotors,2,1600,2600,,
+Cooling package,2,1400,2300,,Oil cooler; radiator; diff cooler
+Oil control,2,500,1200,,Baffled pan or Accusump
+Safety - seat/harness/bar,2,900,1800,,
+Alignment & corner balance,2,300,500,,Recurring
+Custom parts - materials & machining,3,2500,5000,,Suspension links; exhaust; ducting
+Custom parts - tooling & prototyping,3,800,2000,,Filament; fixtures; electronics; sound meter
+Aero,4,3000,6000,,Splitter; floor; diffuser; wing
+Active louver system,4,800,2500,,Gated on CFD result
+Consumables 2yr,1-4,3000,7000,,Tires; pads; fluids; entry fees; fuel
+Powertrain - deferred,5,6000,25000,,See EDR-003; not in first-phase budget

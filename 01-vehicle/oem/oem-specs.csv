@@ -1,0 +1,14 @@
+system,parameter,value,unit,trim_applicability,source,confidence
+dimensions,wheelbase,100.4,in,all Z34 coupe,Nissan published spec,green
+dimensions,track_front,61.0,in,stock wheels,Nissan published spec,yellow
+dimensions,track_rear,61.4,in,stock wheels,Nissan published spec,yellow
+engine,displacement,3696,cc,VQ37VHR,Nissan published spec,green
+engine,power_sae,332,hp,base/sport/touring,Nissan published spec,green
+engine,torque_sae,270,lb-ft,base/sport/touring,Nissan published spec,green
+engine,power_sae,350,hp,Nismo,Nissan published spec,green
+engine,redline,7500,rpm,VQ37VHR,Nissan published spec,yellow
+suspension,front_type,double wishbone,,all,Nissan published spec,green
+suspension,rear_type,multi-link,,all,Nissan published spec,green
+driveline,transmission,CD00A 6MT,,manual cars,secondary,yellow
+driveline,differential,R200 short nose,,LSD on Sport,secondary,yellow
+cooling,factory_oil_cooler,yes,,2012+ model years,MotoIQ / secondary,yellow
